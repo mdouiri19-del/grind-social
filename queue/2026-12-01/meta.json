@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-01",
+ "series": "linkedin",
+ "music": "none",
+ "theme": "why we build: finals schedule, studying for the closest exam first squeezes the heaviest one; GRIND. 14-day list shows each final with its date and syllabus weight side by side, Study Studio mock exam from own slides; glass image 1080x1350 (next 14 days panel, 4 sample finals, 50% row lime, SAMPLE)",
+ "hooks": {
+  "linkedin": "Your first final is in 3 days. The one worth 50% is in 9."
+ },
+ "writing": {
+  "score_script": "100/100, 0 hard fails (pass 1: 95, soft 'no rehook stretch 33'; pass 2: 'first' re-hook in paragraph 2, 100)",
+  "detect": "82.5 PASS (li-human detect.py; pass 1 73.7 REVIEW on VOICE 52, added contractions and 'we built', VOICE 70), humanize.py found 0 artefacts, 0 structural tells",
+  "hook": "Your first final is in 3 days. The one worth 50% is in 9.",
+  "hook_formula": "#12 The Comparison (date vs weight)",
+  "rejected_hooks": [
+   "The exam schedule is out. Now every final feels equally urgent.",
+   "A 20% final and a 50% final don't deserve the same 2 days."
+  ],
+  "facts": "Features: syllabus PDF import (dates + weights), 'what's due in 14 days' priority list sorted by date and weight, Study Studio mock exams from own course files (STRATEGY section 0). 3 days, 9 days, 20/30/25/50% weights and Course A to D are illustrative sample values. No user numbers claimed."
+ }
+}
