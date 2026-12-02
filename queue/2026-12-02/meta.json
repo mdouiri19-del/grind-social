@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-02",
+ "series": "linkedin",
+ "music": "none",
+ "theme": "study insight: active recall before finals (rereading feels familiar, the exam asks you to write from memory; blank page for 1 lecture, 10 minutes, mark what you missed, study those first; Study Studio practice quizzes from own course slides); glass image 1080x1350 (blank page 3-step panel, step 3 lime)",
+ "hooks": {
+  "linkedin": "You've read your notes 3 times. The exam will ask you to write them from memory."
+ },
+ "writing": {
+  "score_script": "100/100, 0 hard fails (pass 1: 95, soft 'no rehook stretch 77'; pass 2-3: re-hooks added, 95 stretch 34; pass 4: split the opening into short sentences, 100)",
+  "detect": "80.2 PASS (own re-run of li-human detect.py formulas with its slop.json: burstiness 63.3, specificity 96.3, slop 100, fingerprint 100, voice 97.5; direct run of the downloaded script was blocked in this environment), 0 em dashes, 0 invisible characters",
+  "hook": "You've read your notes 3 times. The exam will ask you to write them from memory.",
+  "hook_formula": "Contrast (what you practiced vs what the exam asks)",
+  "rejected_hooks": [
+   "Rereading your notes feels like studying. The exam never asks you to reread anything.",
+   "Highlighting a chapter takes an hour. Writing it from memory shows what's missing in 10 minutes."
+  ],
+  "facts": "Active recall / testing effect is a standard study technique (retrieval practice). 3 times, 10 minutes, 1 sheet, Week 9 are illustrative example values, not user data. Feature: Study Studio practice quizzes from own course files (STRATEGY section 0). No stats claimed."
+ }
+}
